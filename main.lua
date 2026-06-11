@@ -1,5 +1,3 @@
-_G.Delay = 0.5 -- Change if it bans you.
-
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local Network = require(game:GetService("ReplicatedStorage").Modules.Network)
